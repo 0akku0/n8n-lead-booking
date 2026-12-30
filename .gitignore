@@ -1,0 +1,4 @@
+data/
+.n8n-demo/
+node_modules/
+*.log
